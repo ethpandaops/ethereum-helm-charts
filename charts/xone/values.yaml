@@ -9,9 +9,11 @@ replicas: 1
 
 image:
   # -- xone container image repository
-  repository: xonesh/xone
+  repository: docker.io/xonesh/xone
   # -- xone container image tag
-  tag: 0.2.9
+  tag: "0.2.9"
+  # -- xone container image digest (linux/amd64 only)
+  digest: "sha256:39444ddd54806ee7976c4cfe4011e4c52e2bf2d1b4592f54a31a7dde7b860ae6"
   # -- xone container pull policy
   pullPolicy: IfNotPresent
 

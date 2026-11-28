@@ -3,9 +3,13 @@
 
 ![Version: 0.1.0](https://img.shields.io/badge/Version-0.1.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
-xOne (xOneRS) is an experimental Ethereum and XDC execution client written in Rust. It speaks the Engine API to a consensus layer client. Licensed under GPL-3.0-or-later.
+xOne (xOneRS) is an experimental Ethereum and XDC execution client written in Rust. It speaks the Engine API to a consensus layer client. xOneRS is open source under AGPL-3.0-or-later; commercial licences available from xOneSH (hello@xone.sh). Source: https://github.com/xOneSH/xone-rs.
 
 **Homepage:** <https://xone.sh/>
+
+## Source Code
+
+* <https://github.com/xOneSH/xone-rs>
 
 ## Values
 
@@ -37,14 +41,14 @@ xOne (xOneRS) is an experimental Ethereum and XDC execution client written in Ru
 | extraVolumes | list | `[]` | Additional volumes |
 | fullnameOverride | string | `""` | Overrides the chart's computed fullname |
 | httpPort | int | `8545` | HTTP Port |
+| image.digest | string | `"sha256:39444ddd54806ee7976c4cfe4011e4c52e2bf2d1b4592f54a31a7dde7b860ae6"` | xone container image digest (linux/amd64 only) |
 | image.pullPolicy | string | `"IfNotPresent"` | xone container pull policy |
-| image.repository | string | `"xonesh/xone"` | xone container image repository |
+| image.repository | string | `"docker.io/xonesh/xone"` | xone container image repository |
 | image.tag | string | `"0.2.9"` | xone container image tag |
 | imagePullSecrets | list | `[]` | Image pull secrets for Docker images |
 | ingress.annotations | object | `{}` | Annotations for Ingress |
 | ingress.enabled | bool | `false` | Ingress resource for the HTTP API |
-| ingress.hosts[0].host | string | `"chart-example.local"` |  |
-| ingress.hosts[0].paths | list | `[]` |  |
+| ingress.hosts | list | `[{"host":"chart-example.local","paths":[]}]` | Ingress host |
 | ingress.tls | list | `[]` | Ingress TLS |
 | initChownData.enabled | bool | `true` | Init container to set the correct permissions to access data directories |
 | initChownData.image.pullPolicy | string | `"IfNotPresent"` | Container pull policy |
@@ -101,8 +105,8 @@ xOne (xOneRS) is an experimental Ethereum and XDC execution client written in Ru
 | serviceMonitor.scrapeTimeout | string | `"30s"` | ServiceMonitor scrape timeout |
 | serviceMonitor.tlsConfig | object | `{}` | ServiceMonitor TLS configuration |
 | terminationGracePeriodSeconds | int | `300` | How long to wait until the pod is forcefully terminated |
-| tolerations | list | `[]` | Tolerations for pods |
-| topologySpreadConstraints | list | `[]` | Topology Spread Constraints for pods |
+| tolerations | list | `[]` | Tolerations for pods # ref: https://kubernetes.io/docs/concepts/configuration/taint-and-toleration/ |
+| topologySpreadConstraints | list | `[]` | Topology Spread Constraints for pods # ref: https://kubernetes.io/docs/concepts/scheduling-eviction/topology-spread-constraints/ |
 | updateStrategy | object | `{"type":"RollingUpdate"}` | Update strategy for the Statefulset |
 | updateStrategy.type | string | `"RollingUpdate"` | Update strategy type |
 | wsPort | int | `8545` | WS Port |

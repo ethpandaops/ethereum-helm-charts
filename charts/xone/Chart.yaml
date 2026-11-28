@@ -2,8 +2,10 @@ apiVersion: v2
 name: xone
 description: >
   xOne (xOneRS) is an experimental Ethereum and XDC execution client written in Rust.
-  It speaks the Engine API to a consensus layer client. Licensed under GPL-3.0-or-later.
+  It speaks the Engine API to a consensus layer client. xOneRS is open source under AGPL-3.0-or-later; commercial licences available from xOneSH (hello@xone.sh). Source: https://github.com/xOneSH/xone-rs.
 home: https://xone.sh/
+sources:
+  - https://github.com/xOneSH/xone-rs
 type: application
 version: 0.1.0
 maintainers:
