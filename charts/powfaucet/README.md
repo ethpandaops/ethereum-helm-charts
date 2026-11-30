@@ -139,7 +139,7 @@ faucetPowRewardPerHash: 500000000000000000 # 0.5 ETH
 | podLabels | object | `{}` | Pod labels |
 | podManagementPolicy | string | `"OrderedReady"` | Pod management policy |
 | priorityClassName | string | `nil` | Pod priority class |
-| replicas | int | `1` | Number of replicas, set to 0 to pause the faucet |
+| replicas | int | `1` | Number of replicas, either 1 or 0 to pause the faucet. Each pod has its own database, so more than one replica is not supported |
 | resources | object | `{}` | Resource requests and limits |
 | securityContext | object | See `values.yaml` | The security context for pods |
 | service.type | string | `"ClusterIP"` | Service type |
