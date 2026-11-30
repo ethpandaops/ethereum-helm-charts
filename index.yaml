@@ -12308,6 +12308,22 @@ entries:
   powfaucet:
   - apiVersion: v2
     appVersion: 2.6.1
+    created: "2026-11-30T10:31:48.059386057Z"
+    description: 'PoW Faucet for EVM chains '
+    digest: 692f63039b243443079f4c23a0533c842afb9a69d85ceeb42dccdf309b713b2c
+    home: https://github.com/pk910/PoWFaucet
+    maintainers:
+    - email: philipp@pk910.de
+      name: pk910
+    name: powfaucet
+    sources:
+    - https://github.com/pk910/PoWFaucet
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/powfaucet-1.3.2/powfaucet-1.3.2.tgz
+    version: 1.3.2
+  - apiVersion: v2
+    appVersion: 2.6.1
     created: "2026-11-25T00:35:52.706577094Z"
     description: 'PoW Faucet for EVM chains '
     digest: 9e50aff047a04f077c6398fc0620e4da82ae992af7efd02c2e10c2a0400c81bd
@@ -15850,4 +15866,4 @@ entries:
     urls:
     - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/xatu-server-0.0.1/xatu-server-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-28T03:22:41.529560554Z"
+generated: "2026-11-30T10:31:48.060134681Z"
