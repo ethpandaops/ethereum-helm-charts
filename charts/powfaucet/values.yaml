@@ -65,6 +65,9 @@ podManagementPolicy: OrderedReady
 # -- Pod priority class
 priorityClassName: null
 
+# -- Number of replicas, set to 0 to pause the faucet
+replicas: 1
+
 # -- Resource requests and limits
 resources: {}
 # limits:
