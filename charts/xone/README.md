@@ -41,10 +41,10 @@ xOne (xOneRS) is an experimental Ethereum and XDC execution client written in Ru
 | extraVolumes | list | `[]` | Additional volumes |
 | fullnameOverride | string | `""` | Overrides the chart's computed fullname |
 | httpPort | int | `8545` | HTTP Port |
-| image.digest | string | `"sha256:39444ddd54806ee7976c4cfe4011e4c52e2bf2d1b4592f54a31a7dde7b860ae6"` | xone container image digest (linux/amd64 only) |
+| image.digest | string | `"sha256:ee8354a837a837702cb6f9fdd8792ff96e80cd914f517b6aea6d9580453f38d5"` | xone container image digest (linux/amd64 only) |
 | image.pullPolicy | string | `"IfNotPresent"` | xone container pull policy |
 | image.repository | string | `"docker.io/xonesh/xone"` | xone container image repository |
-| image.tag | string | `"0.2.9"` | xone container image tag |
+| image.tag | string | `"0.2.11"` | xone container image tag |
 | imagePullSecrets | list | `[]` | Image pull secrets for Docker images |
 | ingress.annotations | object | `{}` | Annotations for Ingress |
 | ingress.enabled | bool | `false` | Ingress resource for the HTTP API |

@@ -88,6 +88,23 @@ spec:
             - name: storage
               mountPath: "/data"
       {{- end }}
+        # xone v0.2.11 and later refuse a JWT secret file that users other than its owner can access.
+        # A Secret volume is group-readable once fsGroup is set, so copy it to a private file first.
+        - name: init-jwt
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}{{- if .Values.image.digest }}@{{ .Values.image.digest }}{{- end }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          command:
+            - sh
+            - -c
+            - cp /jwt-src/jwt.hex /data/jwt.hex && chmod 600 /data/jwt.hex
+          securityContext:
+            {{- toYaml .Values.containerSecurityContext | nindent 12 }}
+          volumeMounts:
+            - name: storage
+              mountPath: "/data"
+            - name: jwt
+              mountPath: "/jwt-src"
+              readOnly: true
       {{- with .Values.imagePullSecrets }}
       imagePullSecrets:
         {{- toYaml . | nindent 8 }}
@@ -114,10 +131,6 @@ spec:
             {{- end }}
             - name: storage
               mountPath: "/data"
-            - name: jwt
-              mountPath: "/data/jwt.hex"
-              subPath: jwt.hex
-              readOnly: true
           ports:
             {{- if .Values.extraContainerPorts }}
               {{ toYaml .Values.extraContainerPorts | nindent 12}}

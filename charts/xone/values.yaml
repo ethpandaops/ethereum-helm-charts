@@ -11,9 +11,9 @@ image:
   # -- xone container image repository
   repository: docker.io/xonesh/xone
   # -- xone container image tag
-  tag: "0.2.9"
+  tag: "0.2.11"
   # -- xone container image digest (linux/amd64 only)
-  digest: "sha256:39444ddd54806ee7976c4cfe4011e4c52e2bf2d1b4592f54a31a7dde7b860ae6"
+  digest: "sha256:ee8354a837a837702cb6f9fdd8792ff96e80cd914f517b6aea6d9580453f38d5"
   # -- xone container pull policy
   pullPolicy: IfNotPresent
 
