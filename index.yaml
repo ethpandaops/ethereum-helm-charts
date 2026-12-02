@@ -15643,6 +15643,22 @@ entries:
     version: 0.0.1
   xatu-server:
   - apiVersion: v2
+    created: "2026-12-02T00:58:16.987344772Z"
+    description: Ethereum p2p monitoring tool that collects events from and controls
+      various Xatu clients.
+    digest: f5e3e83d36a4142774b474cff33cf9451fc9fa0f06258e1a556cb7e83f85cbd1
+    home: https://github.com/ethpandaops/xatu
+    maintainers:
+    - email: sam.calder-mason@ethereum.org
+      name: samcm
+    - email: andrew.davis@ethereum.org
+      name: savid
+    name: xatu-server
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/xatu-server-0.0.16/xatu-server-0.0.16.tgz
+    version: 0.0.16
+  - apiVersion: v2
     created: "2026-11-27T01:29:28.364949135Z"
     description: Ethereum p2p monitoring tool that collects events from and controls
       various Xatu clients.
@@ -15866,4 +15882,4 @@ entries:
     urls:
     - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/xatu-server-0.0.1/xatu-server-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-30T10:31:48.060134681Z"
+generated: "2026-12-02T00:58:16.988177003Z"
