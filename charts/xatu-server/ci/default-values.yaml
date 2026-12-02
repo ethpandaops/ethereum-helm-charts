@@ -1,0 +1,4 @@
+config:
+  services:
+    eventIngester:
+      clientNameSalt: ci-test
