@@ -221,6 +221,9 @@ extraPorts: []
 # -- Additional env variables
 extraEnv: []
 
+# -- Additional sources of env variables, such as Secrets or ConfigMaps, added to the container's envFrom
+extraEnvFrom: []
+
 # -- Deployment rollout strategy
 strategy:
   type: RollingUpdate
