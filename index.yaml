@@ -13927,6 +13927,24 @@ entries:
     version: 0.0.1
   syncoor-server:
   - apiVersion: v2
+    created: "2026-12-04T03:01:10.39423234Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 4.2.0
+    description: Syncoor Server - Used to collect data about multiple syncoor runs.
+    digest: c9f3c63167127279ff8cf21bad859d5bb809d963628fd6581998550debf1cd5b
+    home: https://github.com/ethpandaops/syncoor
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: rafael@skyle.net
+      name: skylenet
+    name: syncoor-server
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/syncoor-server-0.0.2/syncoor-server-0.0.2.tgz
+    version: 0.0.2
+  - apiVersion: v2
     created: "2025-07-31T12:03:02.733049368Z"
     dependencies:
     - name: common
@@ -15882,4 +15900,4 @@ entries:
     urls:
     - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/xatu-server-0.0.1/xatu-server-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-02T00:58:16.988177003Z"
+generated: "2026-12-04T03:01:10.395104349Z"
