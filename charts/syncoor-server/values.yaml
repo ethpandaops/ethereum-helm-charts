@@ -12,6 +12,9 @@ controllers:
           repository: ghcr.io/ethpandaops/syncoor
           tag: master
           pullPolicy: IfNotPresent
+        envFrom:
+          - secretRef:
+              identifier: secretenv
         resources:
           requests:
             #cpu: 200m

@@ -1,6 +1,6 @@
 # syncoor-server
 
-![Version: 0.0.1](https://img.shields.io/badge/Version-0.0.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.0.2](https://img.shields.io/badge/Version-0.0.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Syncoor Server - Used to collect data about multiple syncoor runs.
 
@@ -27,6 +27,7 @@ Kubernetes: `>=1.28.0-0`
 | controllers.main.containers.main.command[0] | string | `"sh"` |  |
 | controllers.main.containers.main.command[1] | string | `"-c"` |  |
 | controllers.main.containers.main.command[2] | string | `"syncoor server --listen=:8080 --auth-token=$AUTH_TOKEN --log-level=info"` |  |
+| controllers.main.containers.main.envFrom[0].secretRef.identifier | string | `"secretenv"` |  |
 | controllers.main.containers.main.image.pullPolicy | string | `"IfNotPresent"` |  |
 | controllers.main.containers.main.image.repository | string | `"ghcr.io/ethpandaops/syncoor"` |  |
 | controllers.main.containers.main.image.tag | string | `"master"` |  |
