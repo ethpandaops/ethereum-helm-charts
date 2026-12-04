@@ -2620,6 +2620,22 @@ entries:
   dugtrio:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-04T03:09:30.675526174Z"
+    description: 'Fault tolerant load balancer for beacon chain RPC apis '
+    digest: 84aef03cf46f35a22432fabb58dd12d08e5308e68cb0a28251410a71c0c07035
+    home: https://github.com/ethpandaops/dugtrio
+    maintainers:
+    - email: philipp@pk910.de
+      name: pk910
+    name: dugtrio
+    sources:
+    - https://github.com/ethpandaops/dugtrio
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/dugtrio-0.0.8/dugtrio-0.0.8.tgz
+    version: 0.0.8
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2025-01-20T12:32:54.512666343Z"
     description: 'Fault tolerant load balancer for beacon chain RPC apis '
     digest: 297a4c92614510ee287f758b0dd9b63da30825ef7572a665566fe57e4c8ab603
@@ -15900,4 +15916,4 @@ entries:
     urls:
     - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/xatu-server-0.0.1/xatu-server-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-04T03:01:10.395104349Z"
+generated: "2026-12-04T03:09:30.677066993Z"
