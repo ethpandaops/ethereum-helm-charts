@@ -203,8 +203,10 @@ dugtrioProxyCallRateLimit: 100
 # -- dugtrio call rate burst (burst number of calls per ip)
 dugtrioProxyCallRateBurst: 1000
 
-# -- blocked proxy paths (regular expressions, eg. "^/eth/v[0-9]+/debug/.*")
-dugtrioProxyBlockedPaths: []
+# -- blocked proxy paths (regular expressions, eg. "^/eth/v[0-9]+/debug/.*"). The default blocks the client-specific APIs, which include write and admin routes (peer management, log levels, heap dumps), so only the standard /eth/ API is proxied.
+dugtrioProxyBlockedPaths:
+  - "^/(caplin|grandine|lighthouse|lodestar|nimbus|prysm|teku)/"
+  - "^/eth/v[0-9]+/lodestar/"
 
 # -- Enable dugtrio UI
 dugtrioFrontendEnabled: true
@@ -269,10 +271,10 @@ config: |
     # call rate burst limit
     callRateBurst: {{ .Values.dugtrioProxyCallRateBurst }}
 
-    {{- if .dugtrioProxyBlockedPaths }}
+    {{- if .Values.dugtrioProxyBlockedPaths }}
     # blocked api paths (regex patterns)
     blockedPaths:
-      {{- range $i, $value := .dugtrioProxyBlockedPaths }}
+      {{- range $i, $value := .Values.dugtrioProxyBlockedPaths }}
       - {{ $value | quote }}
       {{- end }}
     {{- end }}

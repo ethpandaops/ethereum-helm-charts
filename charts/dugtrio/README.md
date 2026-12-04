@@ -1,7 +1,7 @@
 
 # dugtrio
 
-![Version: 0.0.7](https://img.shields.io/badge/Version-0.0.7-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.0.8](https://img.shields.io/badge/Version-0.0.8-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 Fault tolerant load balancer for beacon chain RPC apis
 
@@ -47,7 +47,7 @@ endpoints:
 | dugtrioPoolFollowDistance | int | `10` | number of blocks to keep in dugtrio cache to sort out forks |
 | dugtrioPoolMaxHeadDistance | int | `2` | max head distance for endpoints before not using them anymore |
 | dugtrioPoolScheduler | string | `"rr"` | dugtrio pool scheduler mode |
-| dugtrioProxyBlockedPaths | list | `[]` | blocked proxy paths (regular expressions, eg. "^/eth/v[0-9]+/debug/.*") |
+| dugtrioProxyBlockedPaths | list | `["^/(caplin|grandine|lighthouse|lodestar|nimbus|prysm|teku)/","^/eth/v[0-9]+/lodestar/"]` | blocked proxy paths (regular expressions, eg. "^/eth/v[0-9]+/debug/.*"). The default blocks the client-specific APIs, which include write and admin routes (peer management, log levels, heap dumps), so only the standard /eth/ API is proxied. |
 | dugtrioProxyCallRateBurst | int | `1000` | dugtrio call rate burst (burst number of calls per ip) |
 | dugtrioProxyCallRateLimit | int | `100` | dugtrio call rate limit (number of calls per second per ip) |
 | dugtrioProxyCallTimeout | string | `"10m"` | timeout for dugtrio proxy calls |
