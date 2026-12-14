@@ -70,6 +70,7 @@ spec:
             - >
               export EXTERNAL_PORT=$(kubectl get services -l "pod in (${POD_NAME}), type in (p2p)" -o jsonpath='{.items[0].spec.ports[0].nodePort}');
               export EXTERNAL_IP=$(kubectl get nodes "${NODE_NAME}" -o jsonpath='{.status.addresses[?(@.type=="ExternalIP")].address}');
+              if [ -z "$EXTERNAL_PORT" ] || [ -z "$EXTERNAL_IP" ]; then echo "init-nodeport: EXTERNAL_PORT='$EXTERNAL_PORT' EXTERNAL_IP='$EXTERNAL_IP', both must be set; exiting so the init container is retried" >&2; exit 1; fi;
               echo "EXTERNAL_PORT=$EXTERNAL_PORT" >  /env/init-nodeport;
               echo "EXTERNAL_IP=$EXTERNAL_IP"     >> /env/init-nodeport;
               cat /env/init-nodeport;
