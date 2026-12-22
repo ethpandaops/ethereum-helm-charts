@@ -59,8 +59,7 @@ spec:
             - sh
             - -c
             - >
-              export EXTERNAL_IP=$(kubectl get nodes "${NODE_NAME}" -o jsonpath='{.status.addresses[?(@.type=="ExternalIP")].address}');
-              if [ -z "$EXTERNAL_IP" ]; then echo "init-nodeport: EXTERNAL_IP is empty; exiting so the init container is retried" >&2; exit 1; fi;
+              EXTERNAL_IP=$(kubectl get nodes "${NODE_NAME}" -o jsonpath='{.status.addresses[?(@.type=="ExternalIP")].address}') || { echo "init-nodeport: could not look up the node's addresses; exiting so the init container is retried" >&2; exit 1; };
               echo "EXTERNAL_IP=$EXTERNAL_IP" > /env/init-nodeport;
               cat /env/init-nodeport;
           volumeMounts:
