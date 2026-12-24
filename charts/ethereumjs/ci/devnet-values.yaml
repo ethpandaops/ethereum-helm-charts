@@ -1,4 +1,5 @@
 # Enable devnet mode
 devnet:
   enabled: true
-  name: "devnet-3"
+  name: "devnet-7"
+  baseUrl: "https://raw.githubusercontent.com/ethpandaops/pectra-devnets/master/network-configs"

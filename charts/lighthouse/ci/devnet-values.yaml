@@ -3,3 +3,6 @@ devnet:
   enabled: true
   name: "devnet-3"
   baseUrl: "https://raw.githubusercontent.com/ethpandaops/fusaka-devnets/master/network-configs"
+extraArgs:
+  - --execution-endpoint=http://localhost:8551
+  - --ignore-ws-check
