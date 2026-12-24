@@ -141,10 +141,10 @@ defaultBeaconCommandTemplate: |
     {{- end }}
     {{- if not (contains "--p2p-udp-port=" (.Values.extraArgs | join ",")) }}
     --p2p-udp-port={{ include "prysm.p2pPort" . }}
-    {{- end }}
     {{- /* Prysm's QUIC listener defaults to UDP 13000, so it can't share the default p2pPort with discovery. */}}
     {{- if and (eq (include "prysm.p2pPort" . | int) 13000) (not (contains "--p2p-quic-port=" (.Values.extraArgs | join ","))) }}
     --p2p-quic-port={{ add (include "prysm.p2pPort" .) 1 }}
+    {{- end }}
     {{- end }}
   {{- end }}
     --rpc-host=0.0.0.0

@@ -71,7 +71,7 @@ devnet:
         - name: storage
           mountPath: "/data"
 
-# -- Path within the container to the beacon node binary. The image runs Node 18, which needs
+# -- Path within the container to the client binary. The image runs Node 18, which needs
 # --experimental-global-webcrypto for the client's crypto.getRandomValues.
 defaultBinaryPath: node --experimental-global-webcrypto /usr/app/packages/client/dist/esm/bin/cli.js
 
