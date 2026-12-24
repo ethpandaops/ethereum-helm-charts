@@ -49,6 +49,7 @@ Execution layer clients
 - [`reth`](charts/reth)
 
 Consensus layer clients
+- [`ethlambda`](charts/ethlambda)
 - [`grandine`](charts/grandine)
 - [`lighthouse`](charts/lighthouse)
 - [`lodestar`](charts/lodestar)

@@ -205,7 +205,7 @@ dugtrioProxyCallRateBurst: 1000
 
 # -- blocked proxy paths (regular expressions, eg. "^/eth/v[0-9]+/debug/.*"). The default blocks the client-specific APIs, which include write and admin routes (peer management, log levels, heap dumps), so only the standard /eth/ API is proxied.
 dugtrioProxyBlockedPaths:
-  - "^/(caplin|grandine|lighthouse|lodestar|nimbus|prysm|teku)/"
+  - "^/(caplin|ethlambda|grandine|lighthouse|lodestar|nimbus|prysm|teku)/"
   - "^/eth/v[0-9]+/lodestar/"
 
 # -- Enable dugtrio UI
