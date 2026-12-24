@@ -1,0 +1,9 @@
+# ethlambda needs an anchor to start from, and an engine endpoint to go with the JWT secret.
+# Without an EL behind the endpoint it still starts and serves the beacon API.
+checkpointSync:
+  enabled: true
+  url: https://checkpoint-sync.sepolia.ethpandaops.io
+
+extraArgs:
+  - --network=sepolia
+  - --execution-endpoint=http://localhost:8551

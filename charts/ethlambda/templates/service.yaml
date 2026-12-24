@@ -1,0 +1,34 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "ethlambda.fullname" . }}
+  labels:
+    {{- include "ethlambda.labels" . | nindent 4 }}
+spec:
+  type: ClusterIP
+  ports:
+    - port: {{ include "ethlambda.p2pPort" . }}
+      targetPort: p2p-udp
+      protocol: UDP
+      name: p2p-udp
+    - port: {{ include "ethlambda.gossipsubPort" . }}
+      targetPort: gossip-quic
+      protocol: UDP
+      name: gossip-quic
+    - port: {{ include "ethlambda.gossipsubPort" . }}
+      targetPort: gossip-tcp
+      protocol: TCP
+      name: gossip-tcp
+    - port: {{ .Values.httpPort }}
+      targetPort: http-api
+      protocol: TCP
+      name: http-api
+    - port: {{ .Values.metricsPort }}
+      targetPort: metrics
+      protocol: TCP
+      name: metrics
+  {{- if .Values.extraPorts }}
+    {{ toYaml .Values.extraPorts | nindent 4}}
+  {{- end }}
+  selector:
+    {{- include "ethlambda.selectorLabels" . | nindent 4 }}
