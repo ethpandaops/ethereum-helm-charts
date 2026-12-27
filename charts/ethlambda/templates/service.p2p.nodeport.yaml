@@ -1,0 +1,33 @@
+{{- if .Values.p2pNodePort.enabled -}}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "ethlambda.fullname" $ }}-p2p-0
+  labels:
+    {{- include "ethlambda.labels" $ | nindent 4 }}
+    pod: {{ include "ethlambda.fullname" $ }}-0
+    type: p2p
+spec:
+  type: NodePort
+  externalTrafficPolicy: Local
+  ports:
+    - name: p2p-udp
+      port: {{ include "ethlambda.p2pPort" $ }}
+      protocol: UDP
+      targetPort: p2p-udp
+      nodePort: {{ include "ethlambda.p2pPort" $ }}
+    - name: gossip-quic
+      port: {{ include "ethlambda.gossipsubPort" $ }}
+      protocol: UDP
+      targetPort: gossip-quic
+      nodePort: {{ include "ethlambda.gossipsubPort" $ }}
+    - name: gossip-tcp
+      port: {{ include "ethlambda.gossipsubPort" $ }}
+      protocol: TCP
+      targetPort: gossip-tcp
+      nodePort: {{ include "ethlambda.gossipsubPort" $ }}
+  selector:
+    {{- include "ethlambda.selectorLabels" $ | nindent 4 }}
+    statefulset.kubernetes.io/pod-name: "{{ include "ethlambda.fullname" $ }}-0"
+{{- end }}

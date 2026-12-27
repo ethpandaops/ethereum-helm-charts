@@ -1,0 +1,12 @@
+apiVersion: v2
+name: ethlambda
+description: A minimalist Ethereum consensus client by LambdaClass, written in Rust.
+home: https://ethlambda.xyz
+icon: https://raw.githubusercontent.com/lambdaclass/ethlambda/main/assets/ethlambda_logo_notext.png
+sources:
+  - https://github.com/lambdaclass/ethlambda
+type: application
+version: 0.1.0
+appVersion: "2.0.1"
+maintainers:
+  - name: MegaRedHand
