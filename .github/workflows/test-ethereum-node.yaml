@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        consensus: [teku, prysm, lighthouse, nimbus, lodestar, grandine, silver]
+        consensus: [teku, prysm, lighthouse, nimbus, lodestar, grandine, silver, ethlambda]
         execution: [geth, nethermind, erigon, besu, reth, ethrex]
         network: [sepolia, mainnet]
     steps:

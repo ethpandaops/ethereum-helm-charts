@@ -44,11 +44,13 @@ Execution layer clients
 - [`besu`](charts/besu)
 - [`erigon`](charts/erigon)
 - [`ethereumjs`](charts/ethereumjs)
+- [`ethrex`](charts/ethrex)
 - [`geth`](charts/geth)
 - [`nethermind`](charts/nethermind)
 - [`reth`](charts/reth)
 
 Consensus layer clients
+- [`ethlambda`](charts/ethlambda)
 - [`grandine`](charts/grandine)
 - [`lighthouse`](charts/lighthouse)
 - [`lodestar`](charts/lodestar)

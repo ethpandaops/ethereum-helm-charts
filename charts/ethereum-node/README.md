@@ -1,7 +1,7 @@
 
 # ethereum-node
 
-![Version: 0.2.20](https://img.shields.io/badge/Version-0.2.20-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.2.21](https://img.shields.io/badge/Version-0.2.21-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 This chart acts as an umbrella chart and allows to run a ethereum execution and consensus layer client. It's also able to deploy optional monitoring applications.
 
@@ -14,6 +14,7 @@ This chart acts as an umbrella chart and allows to run a ethereum execution and 
 ## Subcharts
 | Repository | Name | Version |
 |------------|------|---------|
+| file://../ethlambda | ethlambda | 0.1.0 |
 | file://../observoor | observoor | 0.0.4 |
 | file://../rpc-snooper | rpc-snooper | 0.0.2 |
 | file://../silver | silver | 0.1.1 |
@@ -70,7 +71,7 @@ lighthouse:
   enabled: true
 ```
 
-For the execution layer node you can choose between besu, ,erigon, geth or nethermind. To enable one of them you follow the same approach as before:
+For the execution layer node you can choose between besu, erigon, ethrex, geth, nethermind or reth. To enable one of them you follow the same approach as before:
 
 ```yaml
 geth:

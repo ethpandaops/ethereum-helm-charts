@@ -20,6 +20,9 @@ dependencies:
 - name: ethrex
   repository: https://ethpandaops.github.io/ethereum-helm-charts
   version: 0.1.6
+- name: ethlambda
+  repository: file://../ethlambda
+  version: 0.1.0
 - name: grandine
   repository: https://ethpandaops.github.io/ethereum-helm-charts
   version: 0.2.4
@@ -59,5 +62,5 @@ dependencies:
 - name: rpc-snooper
   repository: file://../rpc-snooper
   version: 0.0.2
-digest: sha256:2e2b2cc83978ae7b3e1c8671a231a925570d5e867207fedba5aade946322662c
-generated: "2026-11-27T07:52:22.466141651Z"
+digest: sha256:63fa99eb9ebbceb398408292f748d7dd02bc29e15d1735a841f13be8b2dfb885
+generated: "2026-12-23T22:05:09.082545502Z"

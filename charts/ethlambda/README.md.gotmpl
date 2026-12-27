@@ -1,0 +1,67 @@
+
+{{ template "chart.header" . }}
+{{ template "chart.deprecationWarning" . }}
+
+{{ template "chart.versionBadge" . }}{{ template "chart.typeBadge" . }}
+
+{{ template "chart.description" . }}
+
+{{ template "chart.homepageLine" . }}
+
+{{ template "chart.sourcesSection" . }}
+
+{{ template "chart.requirementsSection" . }}
+
+{{ template "chart.valuesSection" . }}
+
+# Notes
+
+- `extraArgs` must set `--execution-endpoint`. The chart always passes `--execution-jwt-secret`, and ethlambda refuses one without the other.
+- ethlambda uses two P2P ports: one for discovery (`p2pPort`, UDP) and one for peer connections (`gossipsubPort`, QUIC over UDP plus TCP).
+- A first start needs `checkpointSync.enabled` with a `checkpointSync.url`, except on a devnet, which can start from its genesis state.
+- Set the log level with the `RUST_LOG` variable in `extraEnv`.
+
+# Examples
+
+## Beacon node on hoodi
+
+```yaml
+checkpointSync:
+  enabled: true
+  url: https://checkpoint-sync.hoodi.ethpandaops.io
+
+extraArgs:
+  - --network=hoodi
+  - --execution-endpoint=http://<EXECUTION-ENDPOINT>:8551
+```
+
+## Supernode
+
+```yaml
+extraArgs:
+  - --custody-group-count=128
+```
+
+## Using an existing JWT Secret
+
+If the JWT secret is managed outside of Helm (e.g. by an external secrets operator such as External Secrets, Vault or Doppler), reference it instead of letting the chart create one. The Secret must contain the JWT secret as a hex string under the key `jwt.hex`:
+
+```yaml
+existingJwtSecret: my-jwt-secret
+```
+
+## Exposing the P2P ports via NodePort
+
+This will make your node accessible via the Internet using a service of type [NodePort](https://kubernetes.io/docs/concepts/services-networking/service/#nodeport).
+When using `p2pNodePort.enabled` the IP address in your ENR is the "External IP" of the node where the pod is running, and both ports are exposed with the same NodePort numbers.
+
+**Limitations:** You can only run a single replica per chart deployment when using `p2pNodePort.enabled=true`. If you need N nodes, simply deploy the chart N times.
+
+```yaml
+replicas: 1
+
+p2pNodePort:
+  enabled: true
+  port: 31000
+  gossipsubPort: 31001
+```

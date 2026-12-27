@@ -34,9 +34,17 @@ To learn more about the release, try:
 {{ $elCount = add1 $elCount -}}
 {{ $elName = "reth" -}}
 {{- end -}}
+{{- if .Values.ethrex.enabled -}}
+{{ $elCount = add1 $elCount -}}
+{{ $elName = "ethrex" -}}
+{{- end -}}
 
 {{- $clName := "" -}}
 {{- $clCount := 0 | int -}}
+{{- if .Values.ethlambda.enabled -}}
+{{ $clCount = add1 $clCount -}}
+{{ $clName = "ethlambda" -}}
+{{- end -}}
 {{- if .Values.grandine.enabled -}}
 {{ $clCount = add1 $clCount -}}
 {{ $clName = "grandine" -}}
