@@ -8163,6 +8163,26 @@ entries:
     version: 0.0.1
   ethereumjs:
   - apiVersion: v2
+    created: "2026-12-28T05:16:46.206247651Z"
+    description: 'The EthereumJS Client is an Ethereum Execution Client (similar to
+      go-ethereum or Nethermind) written in TypeScript/JavaScript, the non-Smart-Contract
+      language Ethereum dApp developers are most familiar with. It is targeted to
+      be a client for research and development and not meant to be used in production
+      on mainnet for the foreseeable future (out of resource and security considerations). '
+    digest: 17717c5ebb3ed08d56c02dc2c928a3f3d781b3f91882b4ade3d3fad882b5d138
+    home: https://ethereumjs.readthedocs.io/en/latest/
+    icon: https://user-images.githubusercontent.com/47108/78779352-d0839500-796a-11ea-9468-fd2a0b3fe1ef.png
+    maintainers:
+    - email: busa.barnabas@gmail.com
+      name: barnabasbusa
+    name: ethereumjs
+    sources:
+    - https://github.com/ethereumjs/ethereumjs-monorepo
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/ethereumjs-0.1.4/ethereumjs-0.1.4.tgz
+    version: 0.1.4
+  - apiVersion: v2
     created: "2026-11-25T00:35:50.560223085Z"
     description: 'The EthereumJS Client is an Ethereum Execution Client (similar to
       go-ethereum or Nethermind) written in TypeScript/JavaScript, the non-Smart-Contract
@@ -10266,6 +10286,24 @@ entries:
     version: 0.0.1
   lighthouse:
   - apiVersion: v2
+    created: "2026-12-28T05:16:46.418169333Z"
+    description: An open-source Ethereum 2.0 client, written in Rust
+    digest: f8cb1a35426f9c830a5f50c98ee8532cf4bc665970dbab97a6a915cc9c92286d
+    home: https://lighthouse.sigmaprime.io/
+    icon: https://launchpad.ethereum.org/static/media/lighthouse-circle.e0b82d14.png
+    maintainers:
+    - email: rafael@skyle.net
+      name: skylenet
+    - email: busa.barnabas@gmail.com
+      name: barnabasbusa
+    name: lighthouse
+    sources:
+    - https://github.com/sigp/lighthouse
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/lighthouse-1.1.12/lighthouse-1.1.12.tgz
+    version: 1.1.12
+  - apiVersion: v2
     created: "2026-11-27T07:51:18.728889164Z"
     description: An open-source Ethereum 2.0 client, written in Rust
     digest: 455e540fd389b6cc9a4edca77ef9ecd77857a83af668995e099e66a4558ef418
@@ -10734,6 +10772,25 @@ entries:
     - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/lighthouse-0.1.0/lighthouse-0.1.0.tgz
     version: 0.1.0
   lodestar:
+  - apiVersion: v2
+    created: "2026-12-28T05:16:46.621210124Z"
+    description: Lodestar is a open-source TypeScript implementation of the Ethereum
+      consensus engine.
+    digest: 134eac2c806117f8091ea643a61d7da56d2cd078b83d4962e437cf558b5e3054
+    home: https://lodestar.chainsafe.io/
+    icon: https://raw.githubusercontent.com/ChainSafe/lodestar/master/assets/lodestar_icon_300.png
+    maintainers:
+    - email: rafael@skyle.net
+      name: skylenet
+    - email: busa.barnabas@gmail.com
+      name: barnabasbusa
+    name: lodestar
+    sources:
+    - https://github.com/ChainSafe/lodestar
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/lodestar-1.2.5/lodestar-1.2.5.tgz
+    version: 1.2.5
   - apiVersion: v2
     created: "2026-11-27T07:51:18.975691593Z"
     description: Lodestar is a open-source TypeScript implementation of the Ethereum
@@ -11797,6 +11854,24 @@ entries:
     version: 0.1.0
   nimbus:
   - apiVersion: v2
+    created: "2026-12-28T05:16:46.841445095Z"
+    description: An open-source Ethereum consensus layer client, written in Nim
+    digest: c8fc8b9b07e5b30d4286fd472c42b6c60f62a6b1d0cd4129e3945d8d6430f123
+    home: https://nimbus.guide/
+    icon: https://raw.githubusercontent.com/ethereum/staking-launchpad/master/src/static/nimbus-circle.png
+    maintainers:
+    - email: rafael@skyle.net
+      name: skylenet
+    - email: busa.barnabas@gmail.com
+      name: barnabasbusa
+    name: nimbus
+    sources:
+    - https://github.com/status-im/nimbus-eth2
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/nimbus-1.2.5/nimbus-1.2.5.tgz
+    version: 1.2.5
+  - apiVersion: v2
     created: "2026-11-27T09:26:31.897764918Z"
     description: An open-source Ethereum consensus layer client, written in Nim
     digest: 9f6f9354b7820c13a88438a351148a7a90eb4bfa2b331720d36cedad8cbead6d
@@ -12681,6 +12756,24 @@ entries:
     - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/powfaucet-0.0.1/powfaucet-0.0.1.tgz
     version: 0.0.1
   prysm:
+  - apiVersion: v2
+    created: "2026-12-28T05:16:47.07373228Z"
+    description: An open-source Ethereum 2.0 client, written in Go
+    digest: 7cde4c2adb13389763dc211120360267532029a8aec6bc3db51505b2d1496e7a
+    home: https://docs.prylabs.network/docs/getting-started/
+    icon: https://launchpad.ethereum.org/static/media/prysmatic-labs-circle.96c803fe.png
+    maintainers:
+    - email: rafael@skyle.net
+      name: skylenet
+    - email: busa.barnabas@gmail.com
+      name: barnabasbusa
+    name: prysm
+    sources:
+    - https://github.com/prysmaticlabs/prysm
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/prysm-1.2.7/prysm-1.2.7.tgz
+    version: 1.2.7
   - apiVersion: v2
     created: "2026-11-27T07:51:19.509082712Z"
     description: An open-source Ethereum 2.0 client, written in Go
@@ -14164,6 +14257,24 @@ entries:
     - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/syncoor-web-0.0.1/syncoor-web-0.0.1.tgz
     version: 0.0.1
   teku:
+  - apiVersion: v2
+    created: "2026-12-28T05:16:47.289242887Z"
+    description: An open-source Ethereum 2.0 client, written in Java
+    digest: 73d24816317ed010c9719411f4f28fd78a32e23c06a1ad6bf78ad115cf51e828
+    home: https://consensys.net/knowledge-base/ethereum-2/teku/
+    icon: https://launchpad.ethereum.org/static/media/pegasys-teku-circle.4147bb69.png
+    maintainers:
+    - email: rafael@skyle.net
+      name: skylenet
+    - email: busa.barnabas@gmail.com
+      name: barnabasbusa
+    name: teku
+    sources:
+    - https://github.com/Consensys/teku/
+    type: application
+    urls:
+    - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/teku-1.2.4/teku-1.2.4.tgz
+    version: 1.2.4
   - apiVersion: v2
     created: "2026-11-27T07:51:19.826160819Z"
     description: An open-source Ethereum 2.0 client, written in Java
@@ -16082,4 +16193,4 @@ entries:
     urls:
     - https://github.com/ethpandaops/ethereum-helm-charts/releases/download/xatu-server-0.0.1/xatu-server-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-28T03:41:27.354984227Z"
+generated: "2026-12-28T05:16:47.290790104Z"
