@@ -6,7 +6,7 @@ icon: https://avatars.githubusercontent.com/u/66788158?s=200&v=4
 sources:
   - https://github.com/ledgerwatch/erigon
 type: application
-version: 2.0.5
+version: 2.0.6
 maintainers:
   - name: skylenet
     email: rafael@skyle.net
