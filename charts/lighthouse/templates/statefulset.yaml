@@ -72,6 +72,31 @@ spec:
               mountPath: /env
       {{- end }}
       {{- if .Values.devnet.enabled }}
+      {{- if .Values.devnet.waitForConfig }}
+        - name: wait-for-devnet-config
+          image: alpine:latest
+          imagePullPolicy: IfNotPresent
+          securityContext:
+            runAsNonRoot: false
+            runAsUser: 0
+          env:
+            - name: CONFIG_YAML_URL
+              value: {{ tpl .Values.devnet.urls.configYaml . | quote }}
+            - name: GENESIS_SSZ_URL
+              value: {{ tpl .Values.devnet.urls.genesisSsz . | quote }}
+            - name: BOOTSTRAP_NODES_TXT_URL
+              value: {{ tpl .Values.devnet.urls.bootstrapNodesTxt . | quote }}
+            - name: DEPOSIT_CONTRACT_BLOCK_URL
+              value: {{ tpl .Values.devnet.urls.depositContractBlock . | quote }}
+          command:
+            - sh
+            - -c
+            - |
+              {{- .Files.Get "files/wait-for-devnet-config.sh" | nindent 14 }}
+          volumeMounts:
+            - name: storage
+              mountPath: "/data"
+      {{- end }}
         {{- tpl (toYaml .Values.devnet.initContainer | nindent 8) $ }}
       {{- end }}
       {{- if .Values.initChownData.enabled }}

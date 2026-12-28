@@ -72,6 +72,27 @@ spec:
               mountPath: /env
       {{- end }}
       {{- if .Values.devnet.enabled }}
+      {{- if .Values.devnet.waitForConfig }}
+        - name: wait-for-devnet-config
+          image: alpine:latest
+          imagePullPolicy: IfNotPresent
+          securityContext:
+            runAsNonRoot: false
+            runAsUser: 0
+          env:
+            - name: GENESIS_JSON_URL
+              value: {{ tpl .Values.devnet.urls.genesisJson . | quote }}
+            - name: ENODES_TXT_URL
+              value: {{ tpl .Values.devnet.urls.elBootnode . | quote }}
+          command:
+            - sh
+            - -c
+            - |
+              {{- .Files.Get "files/wait-for-devnet-config.sh" | nindent 14 }}
+          volumeMounts:
+            - name: storage
+              mountPath: "/data"
+      {{- end }}
         {{- tpl (toYaml .Values.devnet.initContainer | nindent 8) $ }}
       {{- end }}
       {{- if .Values.initChownData.enabled }}

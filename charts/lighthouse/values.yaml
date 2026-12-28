@@ -51,6 +51,8 @@ devnet:
   baseUrl: "https://raw.githubusercontent.com/ethpandaops/fusaka-devnets/master/network-configs"
   # -- Devnet name (e.g., devnet-3)
   name: "devnet-3"
+  # -- Wait in an init container until the devnet has published a complete, valid config, instead of trying the download once. A disk that already has a chain keeps its config. **Deletes Lighthouse's chain data** if the published genesis has a later genesis time than the one on the disk: the devnet was relaunched, or `name` or `baseUrl` now points at a newer one
+  waitForConfig: false
   # -- URLs for devnet configuration files
   urls:
     # -- Deposit contract block number URL
