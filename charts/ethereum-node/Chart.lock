@@ -16,7 +16,7 @@ dependencies:
   version: 1.1.4
 - name: reth
   repository: https://ethpandaops.github.io/ethereum-helm-charts
-  version: 0.1.11
+  version: 0.1.13
 - name: ethrex
   repository: https://ethpandaops.github.io/ethereum-helm-charts
   version: 0.1.6
@@ -28,7 +28,7 @@ dependencies:
   version: 0.2.4
 - name: lighthouse
   repository: https://ethpandaops.github.io/ethereum-helm-charts
-  version: 1.1.11
+  version: 1.1.14
 - name: lodestar
   repository: https://ethpandaops.github.io/ethereum-helm-charts
   version: 1.2.4
@@ -62,5 +62,5 @@ dependencies:
 - name: rpc-snooper
   repository: file://../rpc-snooper
   version: 0.0.2
-digest: sha256:09d63863d089eea6dc6fac1d38ce445310532c5a1b74444b29c2ebf322c6a2a4
-generated: "2026-12-27T05:47:13.209926748Z"
+digest: sha256:2d0507793e018bfa362a3c937eb84a458785ad595ce4be082594fd52bf7176cc
+generated: "2026-12-28T13:45:42.662867487Z"
